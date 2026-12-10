@@ -1,37 +1,35 @@
-# abhradeepd.github.io
+# Abhradeep Das
 
-**Live site → [abhradeepd.github.io](https://abhradeepd.github.io)**
+**Analytics engineer.** I turn messy, multi-sourced data into one source of truth that people actually trust.
 
-Personal portfolio of **Abhradeep Das** — Analytics Engineer. I build tested, documented data models in dbt and SQL on warehouses like Snowflake and BigQuery, and deliver them as governed, self-service Power BI and Tableau dashboards. Previously at **The World Bank** and **The George Washington University**.
+**[abhradeepd.github.io](https://abhradeepd.github.io)** · [Resume (PDF)](https://abhradeepd.github.io/assets/Abhradeep_Das_AE.pdf) · [LinkedIn](https://www.linkedin.com/in/abhradeep-das-ds09ji3/) · [abhradeep.das@gwu.edu](mailto:abhradeep.das@gwu.edu)
 
-## About the site
+This repository holds my personal site. The site is the short version of who I am and what I've worked on; this page is the shorter one.
 
-A hand-built static site — no frameworks, no build step, zero dependencies. Plain HTML, CSS and JavaScript, hosted free on GitHub Pages.
+## What I do
 
-Design highlights:
+I build the layer between raw data and the decisions made on it: ingestion, tested and documented models in dbt and SQL, and dashboards that teams can serve themselves from without asking which number is right.
 
-- **Dark liquid-glass UI** — translucent frosted panels over a field of color, with a two-tier glass system: darker readable panes for content, brighter thin glass for controls
-- **Physically-motivated interactions** — panels tilt under the cursor with an inertia law scaled to their area (small panes swing, large slabs resist), and a local specular highlight disperses through the spectrum where the pointer touches the glass
-- **An animated data pipeline** in the hero (raw sources → ingest → warehouse → dbt tests → BI) and a metric board with live count-ups and sparklines
-- **Apple system typography** — SF Pro / SF Mono on Apple devices, graceful fallbacks elsewhere
-- A terminal-style loader, scroll-driven section reveals with a nav scrollspy, and a few details for those who look closely
-- Full `prefers-reduced-motion` support
+- **Analytics Engineer, Saayam for All** (Jun 2025 – present, remote). Unified donor and volunteer data from scattered sources into one governed model on Snowflake, orchestrated with Airflow and served to regional teams through Power BI. Automated data-quality tests lifted reliability by 18% and cut manual reporting by 25% across five regions.
+- **Data Science Fellow, The World Bank** (Jan – May 2025). Built the data pipeline and statistics behind a model that ranks climate-governance reforms across 182 countries, using 10+ web sources and 500+ policy documents tagged with Llama 70B.
+- **Research Assistant, The George Washington University.** Research analysis while completing my MS in Data Science (May 2025).
 
-## Repository layout
+## Things I'm building
 
-```
-index.html    → the site (single page)
-style.css     → all styling
-main.js       → loader, reveals, scrollspy, optics engine
-assets/       → avatar + resume PDF
-```
+| Project | Status | Stack |
+|---|---|---|
+| E-commerce analytics warehouse: one governed source of truth for a marketplace's revenue, delivery and repeat-purchase metrics | In progress | dlt, dbt, DuckDB, Elementary, Dagster, Power BI |
+| Event analytics and a governed metrics layer on GA4 clickstream data | In progress | BigQuery, dbt, MetricFlow, Power BI |
+| [Quora question-pair similarity](https://github.com/abhradeepd/NLP-Final-Project-Group-5) | Completed | BERT, XGBoost, Siamese networks, AWS Lambda |
 
-## Running locally
+## Toolbox
 
-Clone or download, then open `index.html` in a browser. That's it — no install, no server needed.
+SQL · Python · dbt · Snowflake · BigQuery · DuckDB · Airflow · Dagster · Power BI (DAX) · Tableau · Git and GitHub Actions · Docker
 
-## Contact
+## About this repository
 
-**abhradeep.das@gwu.edu** · [LinkedIn](https://www.linkedin.com/in/abhradeep-das-ds09ji3/) · [GitHub](https://github.com/abhradeepd)
+The site is a single hand-written page with no framework and no build step, hosted on GitHub Pages. Everything lives in `index.html`; images and the resume are in `assets/`, and `signature/` holds the images for my email signature. To view it locally, open `index.html` in a browser.
 
----
+## Get in touch
+
+Open to analytics engineering, BI engineering and data analyst roles, based in India. The quickest way to reach me is [email](mailto:abhradeep.das@gwu.edu) or [LinkedIn](https://www.linkedin.com/in/dasabhradeep/).
